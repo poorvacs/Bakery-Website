@@ -1,0 +1,184 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fff5f5;
+    color: #444;
+}
+
+/* Header */
+header {
+    background-color: #e88b9c;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffe4b5;
+}
+
+/* Home Section */
+.hero {
+    height: 400px;
+    background: linear-gradient(
+        rgba(0,0,0,0.3),
+        rgba(0,0,0,0.3)
+    ),
+    url("https://images.unsplash.com/photo-1488477181946-6428a0291777?w=1500");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background-color: #e88b9c;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #c85f78;
+}
+
+/* Cake Section */
+.cakes {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.cakes h2,
+.about h2,
+.contact h2 {
+    color: #c85f78;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.cake-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.cake-card {
+    background-color: white;
+    width: 280px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.cake-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.cake-card h3 {
+    margin: 15px 0 10px;
+    color: #c85f78;
+}
+
+.cake-card p {
+    margin-bottom: 10px;
+}
+
+.cake-card h4 {
+    color: #e88b9c;
+    font-size: 20px;
+}
+
+/* About Section */
+.about {
+    background-color: #ffe4e8;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* Contact Section */
+.contact {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.contact p {
+    margin: 12px;
+}
+
+/* Footer */
+footer {
+    background-color: #e88b9c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    .hero-content h2 {
+        font-size: 28px;
+    }
+
+    .cake-card {
+        width: 100%;
+        max-width: 320px;
+    }
+}
