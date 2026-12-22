@@ -268,3 +268,13 @@ footer {
 .hours p {
     margin: 15px;
 }
+
+.offers h2,
+.services h2,
+.why-us h2,
+.reviews h2,
+.hours h2 {
+    color: #c85f78;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
